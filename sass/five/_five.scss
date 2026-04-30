@@ -1,0 +1,313 @@
+.fivetop{
+    margin-top: 200px;
+}
+.fivec{
+    margin-top: 100px;
+    gap: 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.fiveb{
+    margin-top: 200px;
+}
+.fivebb{
+    margin-top: 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    position: relative;
+}
+.fivebb1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    width: 300px;
+    height: 360px;
+    position: absolute;
+    left: 0px;
+    &:hover{
+        width: 500px;
+        .fivebb1all{
+    width: 500px;
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    gap: 10px;
+    padding-top: 20px;
+    padding-left: 20px;
+    .fiveb1img{
+        width: 70px;
+        height: 70px;
+        background-color: rgb(30, 117, 67);
+    }
+    .fiveb1txthiden{
+        opacity: 1;
+    }
+    }
+    }
+}
+.fivebb1all{
+    width: 240px;
+    height: 360px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.fiveb1img{
+    width: 110px;
+    height: 110px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100px;
+}
+.fiveb1txthiden{
+    opacity: 0;
+    max-height: 0;
+}
+.fivebb2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    width: 300px;
+    height: 360px;
+    position: absolute;
+    left: 510px;
+    &:hover{
+        width: 500px;
+        .fivebb2all{
+    width: 500px;
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    gap: 10px;
+    padding-top: 20px;
+    padding-left: 20px;
+    .fiveb2img{
+        width: 70px;
+        height: 70px;
+        background-color: rgb(30, 117, 67);
+    }
+    .fiveb2txthiden{
+        opacity: 1;
+    }
+    }
+    }
+}
+.fivebb2all{
+    width: 240px;
+    height: 360px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.fiveb2img{
+    width: 110px;
+    height: 110px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100px;
+}
+.fiveb2txthiden{
+    opacity: 0;
+    max-height: 0;
+}
+.fivebb3{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    width: 300px;
+    height: 360px;
+    position: absolute;
+    left: 1020px;
+    &:hover{
+        width: 500px;
+        .fivebb3all{
+    width: 500px;
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    gap: 10px;
+    padding-top: 20px;
+    padding-left: 20px;
+    .fiveb3img{
+        width: 70px;
+        height: 70px;
+        background-color: rgb(30, 117, 67);
+    }
+    .fiveb3txthiden{
+        opacity: 1;
+    }
+    }
+    }
+}
+.fivebb3all{
+    width: 240px;
+    height: 360px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.fiveb3img{
+    width: 110px;
+    height: 110px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100px;
+}
+.fiveb3txthiden{
+    opacity: 0;
+    max-height: 0;
+}
+.fivebb4{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    width: 300px;
+    height: 360px;
+    position: absolute;
+    left: 1530px;
+    &:hover{
+        width: 500px;
+        .fivebb4all{
+    width: 500px;
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    gap: 10px;
+    padding-top: 20px;
+    padding-left: 20px;
+    .fiveb4img{
+        width: 70px;
+        height: 70px;
+        background-color: rgb(30, 117, 67);
+    }
+    .fiveb4txthiden{
+        opacity: 1;
+    }
+    }
+    }
+}
+.fivebb4all{
+    width: 240px;
+    height: 360px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.fiveb4img{
+    width: 110px;
+    height: 110px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100px;
+}
+.fiveb4txthiden{
+    opacity: 0;
+    max-height: 0;
+}
+
+.fiveone1{
+    width: 250px;
+    height: 360px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #191919;
+    border-radius: 20px;
+}
+.fiveoneimg{
+    width: 110px;
+    height: 110px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: blueviolet;
+    border-radius: 100px;
+}
+.fiveoneimg1{
+    width: 110px;
+    height: 110px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:rgb(30, 117, 67);
+    border-radius: 100px;
+}
+.pop{
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    max-width: 80%;
+}
+.pop2{
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    max-width: 80%;
+}
+.pop3{
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    max-width: 80%;
+}
+.pop4{
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    max-width: 80%;
+}
+[popover]::backdrop{
+    backdrop-filter: blur(10px);
+}
+:popover-open{
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: fit-content;
+    height: fit-content;
+    background-color: #111;
+    color: aliceblue;
+    border: none;
+    width: 500px;
+    height: 360px;
+    border-radius: 20px;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    justify-content: center;
+    align-items: center;
+}
+.fiveonemain{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 100px;
+    gap: 20px;
+}

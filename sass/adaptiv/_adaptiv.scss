@@ -1,0 +1,358 @@
+@media (min-width: 0px) and (max-width: 425px){
+    main{
+        height: 5900px;
+    }
+    .img{
+        display: none;
+        min-height: 0;
+    }
+    .first{
+        height: 300px;
+    }
+    .togodown{
+        display: none;
+    }
+    .shooz{
+        min-width: 0;
+        min-height: 50px;
+        padding: 0;
+    }
+    .up2{
+        display: none;
+    }
+    .enter{
+        display: none;
+    }
+    .up3{display: none;}
+    h1{
+        font-size: 20px;
+    }
+    .h1{
+        padding: 0;
+    }
+    .h2{
+        padding-top: 30px;
+    }
+    .xz3{
+        font-size: 15px;
+    }
+    .xz4{
+        font-size: 20px;
+        width: 150px;
+        height: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+    }
+    .free{
+        width: 150px;
+        height: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 30px;
+    }
+    .up3{
+        overflow-x: scroll;
+    }
+    .sefiimg{
+        width: 150px;
+        height: 150px;
+    }
+    .sefiimgborder{
+        width: 150px;
+        height: 150px;
+    }
+    .sefiimgborder{
+        border: none;
+    }
+    .sefi2{
+        height: 300px;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+    .grafik31{
+        width: 350px;
+        height: 300px;
+    }
+    .calc{
+        display: none;
+    }
+    .phon{
+        display: none;
+    }
+    .comp{
+        display: none;
+    }
+    .minigrafik{
+        display: none;
+    }
+    .xz6{
+        font-size: 20px;
+        width: 350px;
+        margin-top: 50px;
+    }
+    .xz5{
+        font-size: 15px;
+        width: 350px;
+    }
+    .thitext{
+        margin-top: 150px;
+    }
+    .sp3{
+        font-size: 25px;
+    }
+    .thicontainer{
+        margin-top: 50px;
+        height: 150px;
+        display: grid;
+        gap: 10px;
+        justify-content: start;
+        grid-template-columns: repeat(2,150px);
+        grid-template-rows: repeat(2,80px);
+    }
+    .thicont1{
+        width: 150px;
+    }
+    .thimg1{
+        width: 350px;
+        height: 350px;
+    }
+    .thibottom{
+        display: flex;
+        flex-direction: column;
+    }
+    .thitxt{
+        width: 350px;
+    }
+    .fourtxt{
+        margin-top: 50px;
+    }
+    .four{
+        margin-top: 10px;
+        display: flex;
+        flex-direction: column-reverse;
+        height: 670px;
+    }
+    .fourr{
+        width: 50px;
+        height: 50px;
+        margin-top: 250px;
+    }
+    .fourimg{
+        width: 50px;
+        height: 50px;
+        justify-content: end;
+        align-items: end;
+    }
+    .fourimg1{
+        width: 500px;
+        height: 350px;
+    }
+    .fourl{
+        margin-top: 20px;
+        display: flex;
+        flex-direction: row;
+        overflow-x: scroll;
+        gap: 80px;
+        height: 270px;
+        gap: 100px;
+        width: 100%;
+    }
+    .fourf{
+        width: 70%;
+    }
+    .fours{
+        width: 70%;
+    }
+    .fourt{
+        width: 70%;
+    }
+    .fivetop{
+        margin-top: 50px;
+    }
+    .fivec{
+        overflow-x: scroll;
+        margin-top: 50px;
+        width: 350px;
+    }
+    .fiveb{
+        margin-top: 50px;
+    }
+    
+    .fivebb1{
+        display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    width: 300px;
+    height: 360px;
+    overflow-x: scroll;
+        width: 500px;
+        .fivebb1all{
+    width: 500px;
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    gap: 10px;
+    padding-top: 20px;
+    padding-left: 20px;
+    .fiveb1img{
+        width: 70px;
+        height: 70px;
+        background-color: rgb(30, 117, 67);
+    }}}
+    .fiveb1txthiden{
+        opacity: 1;
+    }
+    .fivebb2{
+        display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    width: 300px;
+    height: 360px;
+    overflow-x: scroll;
+        width: 500px;
+        .fivebb1all{
+    width: 500px;
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    gap: 10px;
+    padding-top: 20px;
+    padding-left: 20px;
+    .fiveb1img{
+        width: 70px;
+        height: 70px;
+        background-color: rgb(30, 117, 67);
+    }}}
+    .fiveb1txthiden{
+        opacity: 1;
+    }
+    .fiveonemain{
+        display: grid;
+        gap: 20px;
+        grid-template-columns: repeat(2, 100px);
+        grid-template-rows: repeat(2, 100px);
+    }
+    .fiveonetxt{
+        display: none;
+    }
+    .fiveoneimg{
+    width: 10px;
+    height: 10px;
+    background-color: #111;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100px;
+    }
+    :popover-open{
+        position: fixed;
+    inset: 0;
+    margin: auto;
+    outline: none;
+    width: fit-content;
+    height: fit-content;
+    background-color: #111;
+    color: aliceblue;
+    border: none;
+    width: 350px;
+    height: 350px;
+    border-radius: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    justify-content: center;
+    align-items: center;
+    }
+    
+    .fiveone1{
+        width: 100px;
+        height: 100px;
+    }
+    .six{
+        flex-direction: column;
+    }
+    .sixr{
+        display: flex;
+        overflow-x: scroll;
+        gap: 200px;
+        width: 400px;
+    }
+    .sixrbot1{
+        display: flex;
+        flex-direction: row;
+    }
+    .sixrbot2{
+        display: flex;
+        flex-direction: row;
+    }
+    .sixrbot3{
+        display: flex;
+        flex-direction: row;
+    }
+    .last{
+        margin-top: 50px;
+    }
+    .lastbot{
+        display: flex;
+        justify-content: center;
+    }
+    .dno{
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: row;
+        gap: 30px;
+    }
+    .fot2{
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        border: none;
+    }
+    .fot3{
+        flex-direction: column;
+        align-items: center;
+        border: none;
+        gap: 20px;
+        margin-top: 150px;
+    }
+    .fot5{
+        flex-direction: row-reverse;
+        gap: 100px;
+        overflow-x: hidden;
+    }
+    .fot5img{
+        gap: 20px;
+    }
+    .fot5donw{
+        display: none;
+    }
+    .fot41{
+        display: none;
+    }.fot42{
+        display: none;
+    }.fot43{
+        display: none;
+    }.fot44{
+        display: none;
+    }.fot45{
+        display: none;
+    }
+    .footer{
+        justify-content: center;
+        width: 350px;
+        min-width: 300px;
+        height: 650px;
+    }
+    .fot5syka{
+        display: none;
+    }
+}
